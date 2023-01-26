@@ -1,4 +1,14 @@
-Para Cada Servidor São Necessarios os Seguintes Parametros
+# Arquivo de Configuração
 
-Porta e Host
+## Para cada servidor
+
+- Porta e Host
+
+- Nome do servidor (opcional)
+
+- Página de erro ( no nginx error_page 404 /custom_404.html;)
+
+- Tamanho do corpo do cliente ( no nginx client_max_body_size )
+
+- Rotas e métodos em HTTP
 
