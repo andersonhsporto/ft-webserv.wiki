@@ -12,3 +12,8 @@
 
 - Rotas e métodos em HTTP
 
+- Lista de métodos http para a rota ( GET, POST, DELETE )
+
+- CGI ?? 
+
+
